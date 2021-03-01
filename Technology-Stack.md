@@ -18,4 +18,4 @@
 
 #### Testing
 * Unit testing
-  * jest
+  * react-testing-library
