@@ -1,4 +1,4 @@
-Used Technologies:
+#### Used Technologies:
 * React (version >= 17)
 * Typescript (version >= 4.0.0)
 * NextJS
@@ -8,10 +8,14 @@ Used Technologies:
 * jest
 * cross-env
 
-Tools
+#### Tools
 * eslint
 * prettier
 * stylelint
 * husky
 * lint-staged
 * commit-lint
+
+#### Testing
+* Unit testing
+  * jest
